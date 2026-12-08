@@ -1,0 +1,36 @@
+Total records loaded: 2155
+
+REVENUE DECOMPOSITION
+=======================================================
+Order volume effect: -7,026.23
+Order value effect: -16,189.18
+Total revenue change: -23,215.42
+
+TOP COUNTRY-CATEGORY REVENUE LOSSES
+=======================================================
+customerCountry   categoryName  octoberRevenue  novemberRevenue  revenueChange
+            USA Meat & Poultry         6691.20              0.0       -6691.20
+        Germany Meat & Poultry         5063.35              0.0       -5063.35
+        Germany    Confections         4119.40              0.0       -4119.40
+        Germany      Beverages         3400.00              0.0       -3400.00
+        Germany        Produce         2700.00              0.0       -2700.00
+        Denmark        Produce         2462.40              0.0       -2462.40
+        Ireland Dairy Products         2329.00              0.0       -2329.00
+            USA Dairy Products         3015.00            961.0       -2054.00
+        Germany     Condiments         2328.68            311.2       -2017.48
+         Sweden Dairy Products         1925.00              0.0       -1925.00
+
+EXPORTING ANALYTICAL DATASETS
+Saved sales_analytics.csv: 2155 rows
+Saved historical_sales.csv: 1291 rows
+Saved monthly_performance.csv: 16 rows
+Saved case_period_sales.csv: 195 rows
+Saved category_contribution.csv: 8 rows
+Saved country_contribution.csv: 16 rows
+Saved product_contribution.csv: 65 rows
+Saved customer_contribution.csv: 42 rows
+Saved country_category_contribution.csv: 81 rows
+Saved customer_activity.csv: 42 rows
+
+ADVANCED ANALYSIS COMPLETED
+Tableau datasets and charts generated.

@@ -1,0 +1,43 @@
+customerID,customerName,octoberRevenue,novemberRevenue,customerStatus,revenueChange
+ALFKI,Alfreds Futterkiste,1208.0,0.0,Inactive in November,-1208.0
+ANATR,Ana Trujillo Emparedados y helados,0.0,320.0,Newly active in November,320.0
+AROUT,Around the Horn,1641.0,547.2,Retained,-1093.8
+BERGS,Berglunds snabbköp,472.5,1459.0,Retained,986.5
+BONAP,Bon app',1296.0,2792.7625,Retained,1496.7624999999998
+BOTTM,Bottom-Dollar Markets,0.0,3118.0,Newly active in November,3118.0
+CHOPS,Chop-suey Chinese,0.0,4202.2,Newly active in November,4202.2
+EASTC,Eastern Connection,0.0,655.0,Newly active in November,655.0
+ERNSH,Ernst Handel,3436.4435000000003,0.0,Inactive in November,-3436.4435000000003
+FAMIA,Familia Arquibaldo,287.8,0.0,Inactive in November,-287.8
+FOLKO,Folk och fä HB,2545.0,0.0,Inactive in November,-2545.0
+FRANK,Frankenversand,1270.75,0.0,Inactive in November,-1270.75
+FRANS,Franchi S.p.A.,93.5,88.0,Retained,-5.5
+GOURL,Gourmet Lanchonetes,3424.0,1498.35,Retained,-1925.65
+HANAR,Hanari Carnes,862.5,0.0,Inactive in November,-862.5
+HILAA,HILARION-Abastos,378.0,0.0,Inactive in November,-378.0
+HUNGO,Hungry Owl All-Night Grocers,4097.98,997.0,Retained,-3100.9799999999996
+ISLAT,Island Trading,0.0,1080.0,Newly active in November,1080.0
+KOENE,Königlich Essen,3463.0,0.0,Inactive in November,-3463.0
+LETSS,Let's Stop N Shop,844.2525,536.4,Retained,-307.8525000000001
+LINOD,LINO-Delicateses,805.425,1850.0,Retained,1044.575
+MAGAA,Magazzini Alimentari Riuniti,0.0,55.2,Newly active in November,55.2
+MEREP,Mère Paillarde,638.5,0.0,Inactive in November,-638.5
+MORGK,Morgenstern Gesundkost,114.0,0.0,Inactive in November,-114.0
+NORTS,North/South,0.0,252.0,Newly active in November,252.0
+OLDWO,Old World Delicatessen,1893.0,0.0,Inactive in November,-1893.0
+PICCO,Piccolo und mehr,0.0,1912.85,Newly active in November,1912.85
+QUEDE,Que Delícia,550.0,0.0,Inactive in November,-550.0
+QUEEN,Queen Cozinha,595.5,1296.75,Retained,701.25
+QUICK,QUICK-Stop,15913.675000000001,4529.8,Retained,-11383.875
+RANCH,Rancho grande,706.0,0.0,Inactive in November,-706.0
+REGGC,Reggiani Caseifici,0.0,1624.5,Newly active in November,1624.5
+RICSU,Richter Supermarkt,0.0,3276.084,Newly active in November,3276.084
+SAVEA,Save-a-lot Markets,12693.75,5278.0,Retained,-7415.75
+SPECD,Spécialités du monde,0.0,52.35,Newly active in November,52.35
+SPLIR,Split Rail Beer & Ale,0.0,1990.0,Newly active in November,1990.0
+THEBI,The Big Cheese,180.4,0.0,Inactive in November,-180.4
+VAFFE,Vaffeljernet,3160.6,736.0,Retained,-2424.6
+VINET,Vins et alcools Chevalier,0.0,379.8,Newly active in November,379.8
+WARTH,Wartian Herkku,0.0,1590.5625,Newly active in November,1590.5625
+WHITC,White Clover Markets,3535.65,1416.0,Retained,-2119.65
+WILMK,Wilman Kala,642.0,0.0,Inactive in November,-642.0

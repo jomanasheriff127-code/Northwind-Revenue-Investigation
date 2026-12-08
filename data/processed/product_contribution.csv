@@ -1,0 +1,66 @@
+productID,productName,categoryName,octoberRevenue,novemberRevenue,revenueChange
+29,Thüringer Rostbratwurst,Meat & Poultry,6362.8060000000005,0.0,-6362.8060000000005
+53,Perth Pasties,Meat & Poultry,4029.48,0.0,-4029.48
+43,Ipoh Coffee,Beverages,2944.0,0.0,-2944.0
+7,Uncle Bob's Organic Dried Pears,Produce,2700.0,0.0,-2700.0
+71,Flotemysost,Dairy Products,2214.5,0.0,-2214.5
+10,Ikura,Seafood,2207.2,0.0,-2207.2
+8,Northwoods Cranberry Sauce,Condiments,2000.0,0.0,-2000.0
+12,Queso Manchego La Pastora,Dairy Products,1520.0,0.0,-1520.0
+62,Tarte au sucre,Confections,3352.4,1922.7,-1429.7
+28,Rössle Sauerkraut,Produce,2462.4,1094.4,-1368.0
+17,Alice Mutton,Meat & Poultry,1866.15,741.0,-1125.15
+44,Gula Malacca,Condiments,1390.675,311.2,-1079.475
+70,Outback Lager,Beverages,1558.5,600.0,-958.5
+68,Scottish Longbreads,Confections,962.5,60.0,-902.5
+59,Raclette Courdavault,Dairy Products,5703.5,4881.25,-822.25
+31,Gorgonzola Telino,Dairy Products,875.0,135.625,-739.375
+54,Tourtière,Meat & Poultry,715.2,0.0,-715.2
+9,Mishi Kobe Niku,Meat & Poultry,582.0,0.0,-582.0
+57,Ravioli Angelo,Grains & Cereals,780.0,204.75,-575.25
+73,Röd Kaviar,Seafood,716.25,225.0,-491.25
+63,Vegie-spread,Condiments,878.0,395.1,-482.9
+26,Gumbär Gummibärchen,Confections,1405.35,961.884,-443.4659999999999
+36,Inlagd Sill,Seafood,855.0,418.0,-437.0
+58,Escargots de Bourgogne,Seafood,417.375,0.0,-417.375
+16,Pavlova,Confections,698.0,301.0125,-396.9875
+45,Rogede sild,Seafood,1045.0,665.0,-380.0
+55,Pâté chinois,Meat & Poultry,648.0,288.0,-360.0
+2,Chang,Beverages,579.5,228.0,-351.5
+51,Manjimup Dried Apples,Produce,1855.0,1510.5,-344.5
+48,Chocolade,Confections,306.0,0.0,-306.0
+47,Zaanse koeken,Confections,517.75,213.75,-304.0
+77,Original Frankfurter Grüne Soße,Condiments,292.5,23.4,-269.1
+65,Louisiana Fiery Hot Pepper Sauce,Condiments,1299.8375,1041.975,-257.8625000000002
+24,Guarana Fantastica,Beverages,247.5,0.0,-247.5
+11,Queso Cabrales,Dairy Products,315.0,105.0,-210.0
+19,Teatime Chocolate Biscuits,Confections,204.7,0.0,-204.7
+46,Spegesild,Seafood,504.0,319.2,-184.8
+75,Rhönbräu Klosterbier,Beverages,325.5,155.0,-170.5
+5,Chef Anton's Gumbo Mix,Condiments,85.4,0.0,-85.4
+41,Jack's New England Clam Chowder,Seafood,521.1,453.55,-67.55000000000001
+1,Chai,Beverages,1084.5,1044.0,-40.5
+35,Steeleye Stout,Beverages,499.5,504.0,4.5
+74,Longlife Tofu,Produce,0.0,50.0,50.0
+13,Konbu,Seafood,0.0,60.0,60.0
+61,Sirop d'érable,Condiments,427.5,513.0,85.5
+34,Sasquatch Ale,Beverages,330.4,420.0,89.60000000000002
+76,Lakkaliköri,Beverages,805.5,900.0,94.5
+3,Aniseed Syrup,Condiments,60.0,200.0,140.0
+32,Mascarpone Fabioli,Dairy Products,128.0,320.0,192.0
+21,Sir Rodney's Scones,Confections,354.0,680.0,326.0
+42,Singaporean Hokkien Fried Mee,Grains & Cereals,0.0,392.0,392.0
+23,Tunnbröd,Grains & Cereals,0.0,396.0,396.0
+4,Chef Anton's Cajun Seasoning,Condiments,132.0,550.0,418.0
+14,Tofu,Produce,0.0,470.8125,470.8125
+52,Filo Mix,Grains & Cereals,28.0,721.0,693.0
+6,Grandma's Boysenberry Spread,Condiments,0.0,750.0,750.0
+64,Wimmers gute Semmelknödel,Grains & Cereals,0.0,798.0,798.0
+50,Valkoinen suklaa,Confections,0.0,942.5,942.5
+56,Gnocchi di nonna Alice,Grains & Cereals,2223.0,3275.6,1052.6
+72,Mozzarella di Giovanni,Dairy Products,0.0,1461.6,1461.6
+30,Nord-Ost Matjeshering,Seafood,58.2525,1553.4,1495.1475
+40,Boston Crab Meat,Seafood,0.0,1637.6,1637.6
+60,Camembert Pierrot,Dairy Products,340.0,2210.0,1870.0
+18,Carnarvon Tigers,Seafood,562.5,2550.0,1987.5
+69,Gudbrandsdalsost,Dairy Products,1773.0,3879.0,2106.0

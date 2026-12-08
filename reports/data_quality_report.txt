@@ -1,0 +1,45 @@
+Invalid orderDate: 0
+Invalid requiredDate: 0
+Invalid shippedDate: 0
+
+PRIMARY KEY VALIDATION
+categories: Duplicate keys = 0, Missing keys = 0
+customers: Duplicate keys = 0, Missing keys = 0
+employees: Duplicate keys = 0, Missing keys = 0
+orders: Duplicate keys = 0, Missing keys = 0
+order_details: Duplicate keys = 0, Missing keys = 0
+products: Duplicate keys = 0, Missing keys = 0
+shippers: Duplicate keys = 0, Missing keys = 0
+
+FOREIGN KEY VALIDATION
+orders.customerID -> customers.customerID: 0 unmatched records
+orders.employeeID -> employees.employeeID: 0 unmatched records
+orders.shipperID -> shippers.shipperID: 0 unmatched records
+order_details.orderID -> orders.orderID: 0 unmatched records
+order_details.productID -> products.productID: 0 unmatched records
+products.categoryID -> categories.categoryID: 0 unmatched records
+employees.reportsTo -> employees.employeeID: 0 unmatched records
+
+NUMERICAL VALIDATION
+Non-positive quantities: 0
+Negative prices: 0
+Invalid discounts: 0
+Negative freight: 0
+
+DATE VALIDATION
+First order date: 2013-07-04 00:00:00
+Last order date: 2015-05-06 00:00:00
+Shipping before order date: 0
+Required date before order date: 0
+Orders without shipping date: 21
+
+EXPORTING DATASETS
+Saved categories.csv: 8 rows
+Saved customers.csv: 91 rows
+Saved employees.csv: 9 rows
+Saved order_details.csv: 2155 rows
+Saved orders.csv: 830 rows
+Saved products.csv: 77 rows
+Saved shippers.csv: 3 rows
+
+DATA CLEANING AND VALIDATION COMPLETED
